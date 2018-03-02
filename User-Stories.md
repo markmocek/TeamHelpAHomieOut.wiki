@@ -1,4 +1,4 @@
-User Story #1) As a user, I should be able to search for food providers in my vicinity.
+**User Story #1)** As a user, I should be able to search for food providers in my vicinity.
    * An input field and search button are visible on the screen.
    * When an input is entered, there should be a list of locations that are generated.
    * Next to each generated location should be a relative price and hours of operation.
