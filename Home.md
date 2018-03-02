@@ -2,7 +2,7 @@ Welcome to the TeamHelpAHomieOut wiki!
 
 # Name: Help a Homie Out 
 
-###### Team: 
+## Team: 
 * Mark Mocek, Project Manager 
    * Email: mmocek@csumb.edu
    * Github: https://github.com/markmocek
@@ -20,13 +20,13 @@ Welcome to the TeamHelpAHomieOut wiki!
    * Github: https://github.com/jingyang1991
    * Slack: @Yang Jing
 
-###### Deliverables: 
+## Deliverables: 
 We plan to make a community based application that focus on bringing useful information to CSUMB students. This information will take the form of location based food options that factor the user's current location and the distance to the restaurant. The application give a list of places coupled with walking or driving distance and omit the restaurants that will close before the user has a chance to arrive at them. The application would also include the ability to store inventory of a user's personal items. Other users will then be able to browse through those items and borrow them.
 
-###### Motivation: 
+## Motivation: 
 As college students are stereotypically seen as starving, we thought of a website that will help students find food in the area of the campus to go and eat that will still allow for textbook purchases. Most students don't usually have access to cars, so walking is a main way for transportation. So finding a great place to eat, that will not break the bank, and is easily accessible is key to many students. 
 
-###### Approach and Technologies:
+## Approach and Technologies:
 * c9 
 * Platform: Heroku 
    * Heroku cloud platform services will be used, as its services supposrts the programming language we will be using to reply our website.  
@@ -35,10 +35,10 @@ As college students are stereotypically seen as starving, we thought of a websit
 * MySql for use of databases 
 * API: Yelp, some barcode scanner, location services, login api (facebook perhaps) 
 
-###### Dependencies and Risks:
+## Dependencies and Risks:
 Our application is dependent on the information given from the various APIs we pull from to generate the data necessary to make the application useful. This makes any issues with those APIs detrimental to our project. A small hurdle that the group may have is that while we are all familiar with the various technologies that we plan to employ, we are not all proficient in those technologies and may have a slightly slower start.
 
-###### Milestones: 
+## Milestones: 
   * M1 - First we would get the base API for Yelp and location services working. We need the application to be able to 
        send a query to the Yelp API and then pull the user's relative location. The location service API will then need to 
        map the distance between the user and the selected location given by the Yelp API.
