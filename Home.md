@@ -15,7 +15,7 @@ Team:
 * Shaikh Sultani
    * Email: ssultani@csumb.edu
    * Github: https://github.com/shsultani
-   * Slack: 
+   * Slack: @ssultani
 * Yang Jing 
    * Email: yjing@csumb.edu
    * Github: 
