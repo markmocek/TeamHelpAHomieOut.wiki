@@ -51,3 +51,5 @@ Our application is dependent on the information given from the various APIs we p
   * M3 - The last milestone would be connectivity between the users. Bringing the functions of the application to a more 
        community focused experience instead of a solitary one. We would implement a way to group up users by location or 
        by other relations and give them access to public information given by the other users.
+
+## System Overview:
