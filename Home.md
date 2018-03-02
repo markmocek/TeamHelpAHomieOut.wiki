@@ -6,8 +6,8 @@ Help a Homie Out
 Team: 
 * Mark Mocek 
    * Email: mmocek@csumb.edu
-   * Github: 
-   * Slack: 
+   * Github: https://github.com/markmocek
+   * Slack: @MarkMocek
 * Zachary Strader
    * Email: zstrader@csumb.edu
    * Github: 
