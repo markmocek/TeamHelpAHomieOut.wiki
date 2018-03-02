@@ -23,6 +23,8 @@ Team:
 
 Deliverables: 
 
+We plan to make a community based application that focus on bringing useful information to CSUMB students. This information will take the form of location based food options that factor the user's current location and the distance to the restaurant. The application give a list of places coupled with walking or driving distance and omit the restaurants that will close before the user has a chance to arrive at them. The application would also include the ability to store inventory of a user's personal items. Other users will then be able to browse through those items and borrow them.
+
 Motivation: 
 
 As college students are stereotypically seen as starving, we thought of a website that will help students find food in the area of the campus to go and eat that will still allow for textbook purchases. Most students don't usually have access to cars, so walking is a main way for transportation. So finding a great place to eat, that will not break the bank, and is easily accessible is key to many students. 
