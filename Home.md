@@ -45,3 +45,6 @@ Milestones:
   M2 - The second big milestone would be setting up the login API and database. This stage would be solidifying the user's 
        individual experience. By setting up the database and login we can customize the user's experience with individual   
        setting and keep relevant information.
+  M3 - The last milestone would be connectivity between the users. Bringing the functions of the application to a more 
+       community focused experience instead of a solitary one. We would implement a way to group up users by location or 
+       by other relations and give them access to public information given by the other users.
