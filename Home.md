@@ -27,7 +27,8 @@ We plan to make a community based application that focus on bringing useful info
 As college students are stereotypically seen as starving, we thought of a website that will help students find food in the area of the campus to go and eat that will still allow for textbook purchases. Most students don't usually have access to cars, so walking is a main way for transportation. So finding a great place to eat, that will not break the bank, and is easily accessible is key to many students. 
 
 ## Approach and Technologies:
-* c9 
+* Development Environment: Cloud9 
+   * With AngularJs support in Cloud9, Cloud9 will be our main development environment. 
 * Platform: Heroku 
    * Heroku cloud platform services will be used, as its services supposrts the programming language we will be using to reply our website.  
 * Version Control: Github 
