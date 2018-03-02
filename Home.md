@@ -33,7 +33,8 @@ As college students are stereotypically seen as starving, we thought of a websit
 * Version Control: Github 
    * Github will be used as our version control for our code management within the team. But it will also host our Project Management. 
 * AngularJs to build the website 
-* MySql for use of databases 
+* Database: MySQL 
+   * Data storage for the site will be made using MySQL. Most our developers are most familiar with this service. 
 * API: Yelp, some barcode scanner, location services, login api (facebook perhaps) 
 
 ## Dependencies and Risks:
