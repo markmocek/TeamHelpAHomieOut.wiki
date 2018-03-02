@@ -30,7 +30,8 @@ As college students are stereotypically seen as starving, we thought of a websit
 * c9 
 * Platform: Heroku 
    * Heroku cloud platform services will be used, as its services supposrts the programming language we will be using to reply our website.  
-* Git for version control and project management 
+* Version Control: Github 
+   * Github will be used as our version control for our code management within the team. But it will also host our Project Management. 
 * AngularJs to build the website 
 * MySql for use of databases 
 * API: Yelp, some barcode scanner, location services, login api (facebook perhaps) 
