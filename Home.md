@@ -39,12 +39,12 @@ Dependencies and Risks:
 Our application is dependent on the information given from the various APIs we pull from to generate the data necessary to make the application useful. This makes any issues with those APIs detrimental to our project. A small hurdle that the group may have is that while we are all familiar with the various technologies that we plan to employ, we are not all proficient in those technologies and may have a slightly slower start.
 
 Milestones: 
-  M1 - First we would get the base API for Yelp and location services working. We need the application to be able to 
+  * M1 - First we would get the base API for Yelp and location services working. We need the application to be able to 
        send a query to the Yelp API and then pull the user's relative location. The location service API will then need to 
        map the distance between the user and the selected location given by the Yelp API.
-  M2 - The second big milestone would be setting up the login API and database. This stage would be solidifying the user's 
-       individual experience. By setting up the database and login we can customize the user's experience with individual   
-       setting and keep relevant information.
-  M3 - The last milestone would be connectivity between the users. Bringing the functions of the application to a more 
+  * M2 - The second big milestone would be setting up the login API and database. This stage would be solidifying the 
+       user's individual experience. By setting up the database and login we can customize the user's experience with 
+       individual setting and keep relevant information.
+  * M3 - The last milestone would be connectivity between the users. Bringing the functions of the application to a more 
        community focused experience instead of a solitary one. We would implement a way to group up users by location or 
        by other relations and give them access to public information given by the other users.
