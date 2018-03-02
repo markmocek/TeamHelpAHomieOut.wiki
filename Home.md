@@ -9,8 +9,8 @@ Welcome to the TeamHelpAHomieOut wiki!
    * Slack: @MarkMocek
 * Zachary Strader, Chief Software Architect 
    * Email: zstrader@csumb.edu
-   * Github: 
-   * Slack: 
+   * Github: https://github.com/ZStrader
+   * Slack: @ZStrader
 * Shaikh Sultani, Chief System Manager/ Release Manager 
    * Email: ssultani@csumb.edu
    * Github: https://github.com/shsultani
