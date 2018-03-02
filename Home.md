@@ -28,7 +28,8 @@ As college students are stereotypically seen as starving, we thought of a websit
 
 ###### Approach and Technologies:
 * c9 
-* Heroku for deployment 
+* Platform: Heroku 
+   * Heroku cloud platform services will be used, as its services supposrts the programming language we will be using to reply our website.  
 * Git for version control and project management 
 * AngularJs to build the website 
 * MySql for use of databases 
