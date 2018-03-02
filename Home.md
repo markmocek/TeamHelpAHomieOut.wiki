@@ -4,19 +4,19 @@ Name:
 Help a Homie Out 
 
 Team: 
-* Mark Mocek, 
+* Mark Mocek, Project Manager 
    * Email: mmocek@csumb.edu
    * Github: https://github.com/markmocek
    * Slack: @MarkMocek
-* Zachary Strader, 
+* Zachary Strader, Chief Software Architect 
    * Email: zstrader@csumb.edu
    * Github: 
    * Slack: 
-* Shaikh Sultani, 
+* Shaikh Sultani, Chief System Manager/ Release Manager 
    * Email: ssultani@csumb.edu
    * Github: https://github.com/shsultani
    * Slack: @ssultani
-* Yang Jing, 
+* Yang Jing, QA Manager 
    * Email: yjing@csumb.edu
    * Github: https://github.com/jingyang1991
    * Slack: @Yang Jing
