@@ -33,6 +33,9 @@ Approach and Technologies:
 * c9 
 * Heroku for deployment 
 * Git for version control and project management 
+* AngularJs to build the website 
+* MySql for use of databases 
+* API: Yelp, some barcode scanner, location services, login api (facebook perhaps) 
 
 Dependencies and Risks:
 
