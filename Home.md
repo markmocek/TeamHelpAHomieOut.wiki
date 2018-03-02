@@ -40,6 +40,8 @@ As college students are stereotypically seen as starving, we thought of a websit
 ## Dependencies and Risks:
 Our application is dependent on the information given from the various APIs we pull from to generate the data necessary to make the application useful. This makes any issues with those APIs detrimental to our project. A small hurdle that the group may have is that while we are all familiar with the various technologies that we plan to employ, we are not all proficient in those technologies and may have a slightly slower start.
 
+![](https://image.slidesharecdn.com/mobileappdevelopmentprojectlifecycle-141126063659-conversion-gate01/95/mobile-app-development-project-lifecycle-2-638.jpg?cb=1416983904)
+
 ## Milestones: 
   * M1 - First we would get the base API for Yelp and location services working. We need the application to be able to 
        send a query to the Yelp API and then pull the user's relative location. The location service API will then need to 
