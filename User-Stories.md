@@ -6,20 +6,20 @@
    * There should be an indicator as to whether or not the user will arrive before closing given the means of 
      transportation.
 
-User Story #2)
+**User Story #2)**
 
-User Story #3)
+**User Story #3)**
 
-User Story #4)
+**User Story #4)**
 
-User Story #5)
+**User Story #5)**
 
-User Story #6)
+**User Story #6)**
 
-User Story #7)
+**User Story #7)**
 
-User Story #8)
+**User Story #8)**
 
-User Story #9)
+**User Story #9)**
 
-User Story #10)
+**User Story #10)**
