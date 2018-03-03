@@ -57,3 +57,4 @@ Our application is dependent on the information given from the various APIs we p
        by other relations and give them access to public information given by the other users.
 
 ## System Overview:
+![](https://imgur.com/eTBe0Zs)
