@@ -40,7 +40,8 @@ As college students are stereotypically seen as starving, we thought of a websit
    * Data storage for the site will be made using MySQL. Most our developers are most familiar with this service. 
 * API: Yelp, some barcode scanner, location services, login api (facebook perhaps) 
 
-![](https://imgur.com/a/dpWGc)
+## System Overview:
+![](https://i.imgur.com/eTBe0Zs.png)
 
 ## Dependencies and Risks:
 Our application is dependent on the information given from the various APIs we pull from to generate the data necessary to make the application useful. This makes any issues with those APIs detrimental to our project. A small hurdle that the group may have is that while we are all familiar with the various technologies that we plan to employ, we are not all proficient in those technologies and may have a slightly slower start.
@@ -55,6 +56,3 @@ Our application is dependent on the information given from the various APIs we p
   * M3 - The last milestone would be connectivity between the users. Bringing the functions of the application to a more 
        community focused experience instead of a solitary one. We would implement a way to group up users by location or 
        by other relations and give them access to public information given by the other users.
-
-## System Overview:
-![](https://i.imgur.com/eTBe0Zs.png)
