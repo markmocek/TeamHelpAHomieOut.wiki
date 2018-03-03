@@ -1,15 +1,16 @@
-**User Story #1)** As a user, I should be able to search for food providers in my vicinity.
-   * An input field and search button are visible on the screen.
-   * When an input is entered, there should be a list of locations that are generated.
-   * Next to each generated location should be a relative price and hours of operation.
-   * There should be a button that lets the user input whether they are walking, biking, or driving to the location.
-   * There should be an indicator as to whether or not the user will arrive before closing given the means of 
-     transportation.
+**User Story #1)** As a user, I should be able to login to my account by using my account name and password. If I don't have an account, I can create a new account.
+  * One text field for user to type in user name.
+  * One text field for user to type in password.
+  * A button for log in called "Log In"
+  * A button for sign up called "Sign Up now!"
+  * If user typed false username of wrong password, it will show "Wrong username or password."
 
 **User Story #2)** As a user, if I don't want to create an account for this website, I can use third party authentication to log in.
- * A button for third party authentication called "Log in with Google account"
-  * An other button for Facebook account called "Log in with Facebook account"
-  * If user choose to use third party authentication, user will be redirected to third website. After the authentication is successfully done, user will be redirected back to the main page.
+  * A button for third party authentication
+  * User can choose to use Google account to authenticate.
+  * If user choose to use third party authentication, user will be redirected to the third party's authentication website.
+  * If third party authentication is successful, user will be redirected back to the main page.
+  * If authentication failed, user will stay on third party's authentication page.
 
 **User Story #3)** On the main page, there is a tab for user profile. User can click on it and go to a separate page for user's profile. Then, user can add image for their account icon and add some descriptions about himself/herself.
   * A tab on the main page to click on, and it redirect to user's profile page.
