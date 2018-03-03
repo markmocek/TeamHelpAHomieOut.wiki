@@ -10,15 +10,15 @@ Welcome to the TeamHelpAHomieOut wiki!
 * Zachary Strader, Chief Software Architect 
    * Email: zstrader@csumb.edu
    * Github: https://github.com/ZStrader
-   * Slack: @ZStrader
+   * Slack: [@ZStrader](https://slack.com/)
 * Shaikh Sultani, Chief System Manager/ Release Manager 
    * Email: ssultani@csumb.edu
    * Github: https://github.com/shsultani
-   * Slack: @ssultani
+   * Slack: [@ssultani](https://slack.com/)
 * Yang Jing, QA Manager 
    * Email: yjing@csumb.edu
    * Github: https://github.com/jingyang1991
-   * Slack: @Yang Jing
+   * Slack: [@Yang Jing](https://slack.com/)
 
 ## Deliverables: 
 We plan to make a community based application that focus on bringing useful information to CSUMB students. This information will take the form of location based food options that factor the user's current location and the distance to the restaurant. The application give a list of places coupled with walking or driving distance and omit the restaurants that will close before the user has a chance to arrive at them. The application would also include the ability to store inventory of a user's personal items. Other users will then be able to browse through those items and borrow them.
