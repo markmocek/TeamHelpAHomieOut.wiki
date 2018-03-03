@@ -33,12 +33,15 @@ As college students are stereotypically seen as starving, we thought of a websit
    * Heroku cloud platform services will be used, as its services supposrts the programming language we will be using to reply our website.  
 * Version Control: Github 
    * Github will be used as our version control for our code management within the team. But it will also host our Project Management. 
-* AngularJS, PHP
+* AngularJS, Node.js, JavaScript
    * AngularJS will work as our frontend of the website. 
-   * PHP will serve as the backend because it works well with AngularJS
+   * Node.JS, and JavaScript will serve as the backend language, since it works well with AngularJS
 * Database: MySQL 
    * Data storage for the site will be made using MySQL. Most our developers are most familiar with this service. 
-* API: Yelp, some barcode scanner, location services, login api (facebook perhaps) 
+* API: Yelp, facebook login, google maps
+   * Yelp api will serve our purposes of finding local food location to the website. 
+   * facebook login for user login. 
+   * Google maps api will allow us to use the data of maps to help the user find the places much easier. 
 
 ## System Overview:
 ![](https://i.imgur.com/GwDubP9.png?1)
