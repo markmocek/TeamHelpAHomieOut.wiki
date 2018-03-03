@@ -41,7 +41,7 @@ As college students are stereotypically seen as starving, we thought of a websit
 * API: Yelp, some barcode scanner, location services, login api (facebook perhaps) 
 
 ## System Overview:
-![](https://i.imgur.com/eTBe0Zs.png)
+![](https://i.imgur.com/eTBe0Zs.png?2)
 
 ## Dependencies and Risks:
 Our application is dependent on the information given from the various APIs we pull from to generate the data necessary to make the application useful. This makes any issues with those APIs detrimental to our project. A small hurdle that the group may have is that while we are all familiar with the various technologies that we plan to employ, we are not all proficient in those technologies and may have a slightly slower start.
