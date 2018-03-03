@@ -6,7 +6,7 @@ Welcome to the TeamHelpAHomieOut wiki!
 * Mark Mocek, Project Manager 
    * Email: mmocek@csumb.edu
    * Github: https://github.com/markmocek
-   * Slack: @MarkMocek
+   * Slack: [@MarkMocek](https://slack.com/)
 * Zachary Strader, Chief Software Architect 
    * Email: zstrader@csumb.edu
    * Github: https://github.com/ZStrader
