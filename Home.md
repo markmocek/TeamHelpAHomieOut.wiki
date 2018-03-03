@@ -55,4 +55,3 @@ Our application is dependent on the information given from the various APIs we p
        by other relations and give them access to public information given by the other users.
 
 ## System Overview:
-![](https://docs.google.com/drawings/d/1XPY68MdcCGjcolYtjr1eq5KA8yGtWZsxixsjBKZ2C3k/edit?usp=sharing)
